@@ -1,0 +1,11 @@
+arm,covariate,smd
+Mens E-Mail,recency,0.006831532454259954
+Mens E-Mail,history,0.00761286832154239
+Mens E-Mail,mens,-0.0045823256374879625
+Mens E-Mail,womens,0.007588929691887142
+Mens E-Mail,newbie,-0.0008918953696535328
+Womens E-Mail,recency,0.005180013205688683
+Womens E-Mail,history,0.006510722458553667
+Womens E-Mail,mens,-0.008630731202832915
+Womens E-Mail,womens,0.004946313992582152
+Womens E-Mail,newbie,0.0025567009140795606

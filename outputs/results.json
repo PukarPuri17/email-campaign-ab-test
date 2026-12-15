@@ -1,0 +1,42 @@
+{
+  "arm_sizes": {
+    "Womens E-Mail": 21387,
+    "Mens E-Mail": 21307,
+    "No E-Mail": 21306
+  },
+  "srm_p_value": 0.9036929575604196,
+  "max_abs_smd": 0.008630731202832915,
+  "minimum_detectable_conversion_lift": 0.3894265065741829,
+  "interaction_test": {
+    "lr_stat": 9.497370015621527,
+    "df": 4.0,
+    "p_value": 0.04980131580816825
+  },
+  "revenue_per_1000_emails": {
+    "Mens E-Mail": {
+      "diff": 769.8271558945368,
+      "ci_low": 490.79683680524465,
+      "ci_high": 1053.8618205607133
+    },
+    "Womens E-Mail": {
+      "diff": 424.41221593659674,
+      "ci_low": 172.92014698202897,
+      "ci_high": 673.6203968113891
+    }
+  },
+  "mens_vs_womens_conversion": {
+    "treatment": 0.01253109306800582,
+    "control": 0.008837144059475383,
+    "diff": 0.003693949008530437,
+    "ci_low": 0.0017462848141901722,
+    "ci_high": 0.005662614423391559,
+    "lift": 0.4180025790764045,
+    "p_value": 0.0002056331622177284
+  },
+  "buyers_spend_p_value_mens_vs_none": 0.9672146049753355,
+  "buyers_avg_order": {
+    "Mens E-Mail": 113.5269288389513,
+    "No E-Mail": 114.00270491803279,
+    "Womens E-Mail": 121.8947619047619
+  }
+}
